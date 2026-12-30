@@ -203,6 +203,32 @@ a:focus-visible {
     color: var(--ink-soft);
 }
 
+/* Favorites: a red dot hanging in the margin, so titles stay aligned */
+.favorite-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--red);
+}
+
+.post-list li { position: relative; }
+
+.post-list .favorite-dot {
+    position: absolute;
+    left: -15px;
+    top: calc(0.55rem + 0.7em - 2.5px);
+}
+
+.favorites-legend {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 0.82rem;
+    color: var(--ink-soft);
+}
+
+.favorites-legend .favorite-dot { vertical-align: 0.08em; }
+
 /* Single post */
 .post time {
     display: block;
